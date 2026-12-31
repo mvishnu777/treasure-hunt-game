@@ -1,25 +1,38 @@
-# Treasure Hunt Adventure
+# Treasure Hunt Adventure (Beginner Java)
 
-A beginner-friendly Java console game based on the project brief.
+A beginner-friendly console-based Java treasure hunt game using basic OOP concepts.
 
-## Files
+## How to run
 
-- `Game.java` starts the game and reads keyboard input.
-- `Player.java` stores the player's health, coins, keys, position, and shield.
-- `GameMap.java` creates and displays the 5 by 5 grid.
-- `GameItem.java` is the parent class for items.
-- `Coin.java`, `Snake.java`, `Trap.java`, `Key.java`, `HealthPotion.java`, `Shield.java`, `Clue.java`, and `Treasure.java` define item actions.
-- `GameManager.java` handles movement and game rules.
+Make sure Java JDK is installed. Open a terminal in this folder and run:
 
-## Run the game
+    javac Game.java
+    java Game
 
-Open a terminal in this folder and run:
+## Controls
 
-```text
-javac *.java
-java Game
-```
+- W: Move up
+- A: Move left
+- S: Move down
+- D: Move right
 
-Use W to move up, A to move left, S to move down, and D to move right. Enter Q to quit.
+## Game rules
 
-The treasure is always at `(4, 4)`. Find the randomly placed key before reaching it. The map shows `?` for a hidden square, `P` for your position, and the item's letter after you visit that square.
+- The player starts at (0, 0) with 100 health.
+- Collect coins to earn 10 coins.
+- A snake reduces health by 20 unless a shield protects you.
+- A trap reduces health by 10.
+- A shield protects against one snake attack.
+- A health potion restores 20 health, up to 100.
+- Find a key before collecting the treasure.
+- The game ends when health reaches zero or the treasure is found.
+
+## OOP concepts used
+
+- Classes and objects
+- Inheritance
+- Methods and constructors
+- Two-dimensional arrays
+- Conditional statements and loops
+
+All game classes are kept in one file, Game.java, to make the project easier for beginners to read and run.
